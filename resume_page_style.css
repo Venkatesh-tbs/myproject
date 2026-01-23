@@ -1,0 +1,28 @@
+body{
+    font-family: Arial;
+    margin: 20px;
+    background: linear-gradient(to right , rgb(130, 70, 70) , rgb(150, 150, 46) , rgb(126, 57, 126));
+}
+header{
+    text-align: center;
+}
+nav{
+text-decoration: none;
+margin: 10px;
+}
+section{
+    padding: 10px;
+    border: 1px solid rgb(10, 10, 10);
+    margin-top:  10px;
+    background-color: rgb(92, 133, 133);
+}
+.menu a{
+    border: 2px solid black;
+    border-radius: 15px;
+    margin: 5px;
+    padding: 5px;
+    background-color: rgb(191, 145, 205);
+}
+footer{
+    text-align: center;
+}
